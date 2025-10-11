@@ -227,7 +227,7 @@ const projectGalleries = {
         images: [
             "img/projects/project1/foto1.jpg",
             "img/projects/project1/foto2.jpg",
-            "img/projects/project1/foto3.bmp"
+            "img/projects/project1/foto3.jpg"
         ]
     },
     project2: {
@@ -392,4 +392,5 @@ document.getElementById('galleryModal')?.addEventListener('click', (e) => {
     if (e.target.id === 'galleryModal') {
         closeGallery();
     }
+
 });
